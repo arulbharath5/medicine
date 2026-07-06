@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Science Olympiad Event Study Guide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      body {
+        background: linear-gradient(160deg, #07131f, #081926 55%, #09111c);
+      }
+      .detail-page {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 3rem 1.25rem 4rem;
+      }
+      .detail-hero {
+        background: rgba(15, 33, 52, 0.94);
+        border: 1px solid rgba(255,255,255,0.09);
+        border-radius: 24px;
+        padding: 1.6rem;
+        margin-bottom: 1rem;
+      }
+      .detail-hero h1 {
+        margin: 0.25rem 0 0.8rem;
+        font-size: clamp(1.8rem, 3.3vw, 2.6rem);
+      }
+      .detail-hero p {
+        color: var(--muted);
+        line-height: 1.7;
+      }
+      .detail-grid {
+        display: grid;
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 1rem;
+      }
+      .detail-card {
+        background: rgba(15, 33, 52, 0.94);
+        border: 1px solid rgba(255,255,255,0.09);
+        border-radius: 20px;
+        padding: 1.2rem;
+      }
+      .detail-card h2 {
+        margin-top: 0;
+        font-size: 1.12rem;
+      }
+      .detail-card ul,
+      .detail-card ol {
+        color: var(--muted);
+        line-height: 1.7;
+        padding-left: 1.1rem;
+      }
+      .back-link {
+        display: inline-block;
+        margin-bottom: 1rem;
+        color: var(--accent);
+        text-decoration: none;
+        font-weight: 700;
+      }
+      @media (max-width: 900px) {
+        .detail-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="detail-page">
+      <a class="back-link" href="index.html">← Back to all events</a>
+      <section class="detail-hero">
+        <span class="pill">Event Study Guide</span>
+        <h1>Event Title</h1>
+        <p>Detailed explanation of the event, its conceptual foundations, and how students should study it for deep mastery.</p>
+      </section>
+      <div class="detail-grid">
+        <section class="detail-card">
+          <h2>Core concepts</h2>
+          <ul>
+            <li>Essential mechanisms and foundational principles</li>
+            <li>Terms and processes students must understand at a deep level</li>
+            <li>Connections between structure, function, and pathology</li>
+          </ul>
+        </section>
+        <section class="detail-card">
+          <h2>Study strategy</h2>
+          <ol>
+            <li>Learn the core mechanism first</li>
+            <li>Connect the mechanism to examples and case studies</li>
+            <li>Practice explaining the concept aloud in clear, rigorous language</li>
+          </ol>
+        </section>
+        <section class="detail-card">
+          <h2>High-yield examples</h2>
+          <ul>
+            <li>Representative examples that demonstrate the concept in action</li>
+            <li>Diagnostic or experimental reasoning patterns</li>
+            <li>Common mistakes students should avoid</li>
+          </ul>
+        </section>
+        <section class="detail-card">
+          <h2>Exam and application focus</h2>
+          <ul>
+            <li>How the concept appears in practical or competition-style scenarios</li>
+            <li>Why this topic matters beyond memorization</li>
+            <li>Suggested review questions and next steps</li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </body>
+</html>

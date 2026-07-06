@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Disease Detectives Study Guide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      body { background: linear-gradient(160deg, #07131f, #081926 55%, #09111c); }
+      .detail-page { max-width: 1100px; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+      .detail-hero { background: rgba(15,33,52,0.94); border: 1px solid rgba(255,255,255,0.09); border-radius: 24px; padding: 1.6rem; margin-bottom: 1rem; }
+      .detail-hero h1 { margin: 0.25rem 0 0.8rem; font-size: clamp(1.8rem, 3.3vw, 2.6rem); }
+      .detail-hero p { color: var(--muted); line-height: 1.7; }
+      .detail-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 1rem; }
+      .detail-card { background: rgba(15,33,52,0.94); border: 1px solid rgba(255,255,255,0.09); border-radius: 20px; padding: 1.2rem; }
+      .detail-card h2 { margin-top: 0; font-size: 1.12rem; }
+      .detail-card ul, .detail-card ol { color: var(--muted); line-height: 1.7; padding-left: 1.1rem; }
+      .back-link { display: inline-block; margin-bottom: 1rem; color: var(--accent); text-decoration: none; font-weight: 700; }
+      @media (max-width: 900px) { .detail-grid { grid-template-columns: 1fr; } }
+    </style>
+  </head>
+  <body>
+    <div class="detail-page">
+      <a class="back-link" href="index.html">← Back to all events</a>
+      <section class="detail-hero">
+        <span class="pill">Div B + Div C</span>
+        <h1>Disease Detectives</h1>
+        <p>This event requires students to think like epidemiologists and public health investigators. The goal is to understand how disease spreads, how outbreaks are detected, and how data can be used to identify the source and control the problem.</p>
+        <p><a class="back-link" href="event-disease.html">Focused study page for Disease Detectives</a></p>
+      </section>
+      <div class="detail-grid">
+        <section class="detail-card">
+          <h2>What to learn in detail</h2>
+          <ul>
+            <li>Modes of transmission, reservoirs, vectors, incubation periods, attack rates, and attack rate calculations that help distinguish outbreak patterns</li>
+            <li>Epidemiological measures including prevalence, incidence, mortality, morbidity, case fatality rate, and reproductive number, and how each one informs risk and response</li>
+            <li>Case definitions, contact tracing, outbreak curves, cluster analysis, source identification, and why the timeline of symptoms matters when tracing exposure</li>
+            <li>How host immunity, environmental conditions, pathogen traits, and social behavior influence spread, severity, and persistence of disease in populations</li>
+            <li>Population-level control strategies such as vaccination, isolation, quarantine, sanitation, public communication, and surveillance systems</li>
+            <li>How antibiotic resistance, healthcare infrastructure, population density, travel patterns, and public health policy shape outbreak response and prevention</li>
+          </ul>
+        </section>
+        <section class="detail-card">
+          <h2>Study resources</h2>
+          <ul>
+            <li><a href="https://www.cdc.gov/" target="_blank" rel="noopener">CDC</a></li>
+            <li><a href="https://www.who.int/" target="_blank" rel="noopener">World Health Organization</a></li>
+            <li><a href="https://www.coursera.org/learn/epidemiology" target="_blank" rel="noopener">Coursera Epidemiology</a></li>
+            <li><a href="https://www.khanacademy.org/science/biology/biology-of-disease" target="_blank" rel="noopener">Khan Academy Biology of Disease</a></li>
+          </ul>
+        </section>
+        <section class="detail-card">
+          <h2>Deep study focus</h2>
+          <ul>
+            <li>Why respiratory pathogens spread differently than foodborne illnesses</li>
+            <li>How one case can reveal a hidden broader epidemic when symptoms are clustered</li>
+            <li>Why antibiotic resistance changes treatment choices and public health policy</li>
+            <li>How vaccination changes the effective reproduction number of a pathogen</li>
+            <li>How social behavior, travel, and contact networks accelerate spread</li>
+          </ul>
+        </section>
+        <section class="detail-card">
+          <h2>Best ways to learn it</h2>
+          <ul>
+            <li>Follow each disease from exposure to symptoms to prevention</li>
+            <li>Convert raw information into timelines, outbreak curves, and case clusters</li>
+            <li>Compare common-source and propagated outbreaks using real-life examples</li>
+            <li>Explain why some interventions work better than others in different settings</li>
+            <li>Practice building a full outbreak response plan from a short scenario</li>
+          </ul>
+        </section>
+        <section class="detail-card">
+          <h2>National-level mastery checklist</h2>
+          <ul>
+            <li>Understand transmission pathways and how they change with host, environment, and behavior</li>
+            <li>Calculate or interpret epidemiological measures with confidence</li>
+            <li>Recognize how to distinguish between a cluster, an outbreak, and an epidemic</li>
+            <li>Be able to explain public health interventions in terms of impact and practicality</li>
+            <li>Know how data, symptoms, and timing can point to the most likely source</li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </body>
+</html>

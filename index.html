@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Science Olympiad 2026-2027 Deep Study App</title>
+    <meta
+      name="description"
+      content="A detailed study platform for Science Olympiad 2026-2027 for both Div B and Div C with deep, medical-school-style content."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Science Olympiad 2026-2027 • Deep Study Application</p>
+        <h1>Study at the depth of AP Biology and medical school textbooks.</h1>
+        <p class="hero-copy">
+          This app is designed for ambitious students preparing for both Division B and Division C.
+          Every event module goes beyond memorization with physiology, pathology, genetics, experimental reasoning,
+          and exam-style conceptual understanding.
+        </p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" data-filter="all">Explore all events</button>
+          <button class="btn btn-secondary" data-filter="div-b">Division B</button>
+          <button class="btn btn-secondary" data-filter="div-c">Division C</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="stats-panel">
+        <div class="stat-card">
+          <strong>10+</strong>
+          <span>event modules</span>
+        </div>
+        <div class="stat-card">
+          <strong>Deep</strong>
+          <span>conceptual study guides</span>
+        </div>
+        <div class="stat-card">
+          <strong>AP Bio</strong>
+          <span>and textbook-level depth</span>
+        </div>
+      </section>
+
+      <section class="section-heading">
+        <h2>Choose your focus</h2>
+        <p>Filter by division and jump into the events that matter most for 2026–2027 preparation.</p>
+      </section>
+
+      <section class="filter-bar" aria-label="Event filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="div-b">Div B</button>
+        <button class="filter-btn" data-filter="div-c">Div C</button>
+      </section>
+
+      <section class="events-grid" id="events">
+        <a class="event-card div-b div-c" data-division="div-b div-c" data-href="event-anatomy.html" href="event-anatomy.html">
+          <div class="event-top">
+            <span class="pill">Div B + Div C</span>
+            <h3>Anatomy & Physiology</h3>
+          </div>
+          <p>
+            Understand anatomy as a system of form and function, where each organ, tissue, and pathway exists to preserve homeostasis under changing conditions.
+          </p>
+          <span class="detail-btn">Open full study guide</span>
+        </a>
+
+        <a class="event-card div-b div-c" data-division="div-b div-c" data-href="event-disease.html" href="event-disease.html">
+          <div class="event-top">
+            <span class="pill">Div B + Div C</span>
+            <h3>Disease Detectives</h3>
+          </div>
+          <p>
+            Study disease as a chain of biological events involving host susceptibility, environmental exposures, pathogen traits, and outbreak dynamics.
+          </p>
+          <span class="detail-btn">Open full study guide</span>
+        </a>
+
+        <a class="event-card div-b div-c" data-division="div-b div-c" data-href="event-heredity.html" href="event-heredity.html">
+          <div class="event-top">
+            <span class="pill">Div B + Div C</span>
+            <h3>Heredity</h3>
+          </div>
+          <p>
+            Move beyond basic inheritance and study how DNA sequence, chromosomal behavior, and gene expression create observed traits across generations.
+          </p>
+          <span class="detail-btn">Open full study guide</span>
+        </a>
+
+        <a class="event-card div-c" data-division="div-c" data-href="event-cell-biology.html" href="event-cell-biology.html">
+          <div class="event-top">
+            <span class="pill">Div C</span>
+            <h3>Cell Biology</h3>
+          </div>
+          <p>
+            Explore the molecular logic of life by studying organelles, signaling, cell cycle control, apoptosis, and the biochemical precision that sustains cells.
+          </p>
+          <span class="detail-btn">Open full study guide</span>
+        </a>
+
+        <a class="event-card div-b div-c" data-division="div-b div-c" data-href="event-ecology.html" href="event-ecology.html">
+          <div class="event-top">
+            <span class="pill">Div B + Div C</span>
+            <h3>Ecology</h3>
+          </div>
+          <p>
+            Understand ecosystems as living networks where energy, nutrients, competition, predation, and environmental change shape survival over time.
+          </p>
+          <span class="detail-btn">Open full study guide</span>
+        </a>
+
+        <a class="event-card div-c" data-division="div-c" data-href="event-forensics.html" href="event-forensics.html">
+          <div class="event-top">
+            <span class="pill">Div C</span>
+            <h3>Forensics</h3>
+          </div>
+          <p>
+            Build forensic reasoning by connecting chemistry, biology, and scientific skepticism to evidence interpretation, contamination control, and chain-of-custody logic.
+          </p>
+          <span class="detail-btn">Open full study guide</span>
+        </a>
+
+        <a class="event-card div-b div-c" data-division="div-b div-c" data-href="event-microbe.html" href="event-microbe.html">
+          <div class="event-top">
+            <span class="pill">Div B + Div C</span>
+            <h3>Microbe Mission</h3>
+          </div>
+          <p>
+            Study microbes as biological systems that shape health, biotechnology, ecology, and disease through structure, reproduction, and metabolic strategy.
+          </p>
+          <span class="detail-btn">Open full study guide</span>
+        </a>
+      </section>
+
+      <section class="study-section">
+        <div class="study-card">
+          <h3>How this app helps students study</h3>
+          <ul>
+            <li>Starts with broad concepts and moves into mechanism, application, and diagnosis.</li>
+            <li>Includes signals for how events connect across biology, chemistry, and data analysis.</li>
+            <li>Supports deep review with structured learning rather than shallow memorization.</li>
+          </ul>
+        </div>
+        <div class="study-card accent">
+          <h3>Suggested study rhythm</h3>
+          <ol>
+            <li>Read the event overview and core concepts.</li>
+            <li>Study the mechanisms and vocabulary in depth.</li>
+            <li>Apply the ideas through cases, diagrams, and short practice prompts.</li>
+          </ol>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

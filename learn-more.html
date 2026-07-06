@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>What Students Learn</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      body { background: linear-gradient(160deg, #07131f, #081926 55%, #09111c); }
+      .page { max-width: 1100px; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+      .hero { background: rgba(15,33,52,0.94); border: 1px solid rgba(255,255,255,0.09); border-radius: 24px; padding: 1.6rem; margin-bottom: 1rem; }
+      .hero h1 { margin: 0.25rem 0 0.8rem; font-size: clamp(1.8rem, 3.3vw, 2.6rem); }
+      .hero p { color: var(--muted); line-height: 1.7; }
+      .grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1rem; }
+      .card { background: rgba(15,33,52,0.94); border: 1px solid rgba(255,255,255,0.09); border-radius: 20px; padding: 1.2rem; }
+      .card h2 { margin-top: 0; font-size: 1.12rem; }
+      .card ul { color: var(--muted); line-height: 1.7; padding-left: 1.1rem; }
+      .back-link { display: inline-block; margin-bottom: 1rem; color: var(--accent); text-decoration: none; font-weight: 700; }
+      @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <a class="back-link" href="index.html">← Back to all events</a>
+      <section class="hero">
+        <span class="pill">Learning Resource</span>
+        <h1>What Students Learn</h1>
+        <p>This page brings together the major concepts students are expected to understand deeply across the Science Olympiad events. It is designed as a bridge between event-specific pages and the broader scientific ideas behind them.</p>
+      </section>
+      <div class="grid">
+        <section class="card">
+          <h2>Core biological principles</h2>
+          <ul>
+            <li>Cell structure, function, and signaling</li>
+            <li>Homeostasis and physiological regulation</li>
+            <li>Genetics, inheritance, and gene expression</li>
+            <li>Microbial biology, disease, and immunity</li>
+          </ul>
+        </section>
+        <section class="card">
+          <h2>Core scientific reasoning skills</h2>
+          <ul>
+            <li>Using evidence to support or reject explanations</li>
+            <li>Reading graphs, data, and experimental results</li>
+            <li>Identifying patterns in disease outbreaks and ecosystems</li>
+            <li>Applying logic to forensic and investigative questions</li>
+          </ul>
+        </section>
+        <section class="card">
+          <h2>How these topics connect</h2>
+          <ul>
+            <li>Biology and chemistry work together in forensic and physiological analysis</li>
+            <li>Ecology connects organisms to environment and evolution</li>
+            <li>Heredity and cell biology explain how traits and cells are regulated</li>
+            <li>Epidemiology and microbiology connect infection, immunity, and public health</li>
+          </ul>
+        </section>
+        <section class="card">
+          <h2>How students should study</h2>
+          <ul>
+            <li>Learn mechanisms before memorizing terms</li>
+            <li>Build conceptual links instead of isolated facts</li>
+            <li>Use diagrams, examples, and real-world cases</li>
+            <li>Practice explaining topics out loud and in writing</li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </body>
+</html>
