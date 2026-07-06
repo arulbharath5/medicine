@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Study Hub & Coach</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      body { background: linear-gradient(160deg, #07131f, #081926 55%, #09111c); }
+      .detail-page { max-width: 1200px; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+      .detail-hero { background: rgba(15,33,52,0.94); border: 1px solid rgba(255,255,255,0.09); border-radius: 24px; padding: 1.6rem; margin-bottom: 1rem; }
+      .detail-hero h1 { margin: 0.25rem 0 0.8rem; font-size: clamp(1.8rem, 3.3vw, 2.6rem); }
+      .detail-hero p { color: var(--muted); line-height: 1.7; }
+      .detail-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 1rem; }
+      .detail-card { background: rgba(15,33,52,0.94); border: 1px solid rgba(255,255,255,0.09); border-radius: 20px; padding: 1.2rem; }
+      .detail-card h2 { margin-top: 0; font-size: 1.12rem; }
+      .detail-card ul, .detail-card ol { color: var(--muted); line-height: 1.7; padding-left: 1.1rem; }
+      .back-link { display: inline-block; margin-bottom: 1rem; color: var(--accent); text-decoration: none; font-weight: 700; }
+      @media (max-width: 900px) { .detail-grid { grid-template-columns: 1fr; } }
+    </style>
+  </head>
+  <body>
+    <div class="detail-page">
+      <a class="back-link" href="index.html">← Back to all events</a>
+      <section class="detail-hero">
+        <span class="pill">Student Learning Hub</span>
+        <h1>Study Hub & Coach</h1>
+        <p>This section is designed to help students learn actively. Instead of just reading notes, the coach asks guiding questions, gives hints, and encourages deeper thinking so students build understanding step by step.</p>
+      </section>
+
+      <div class="detail-grid">
+        <section class="detail-card">
+          <h2>AI-style study coach</h2>
+          <label class="coach-label" for="eventSelect">Choose an event</label>
+          <select id="eventSelect" class="coach-select">
+            <option value="anatomy">Anatomy & Physiology</option>
+            <option value="disease">Disease Detectives</option>
+            <option value="heredity">Heredity</option>
+            <option value="cell">Cell Biology</option>
+            <option value="ecology">Ecology</option>
+            <option value="forensics">Forensics</option>
+            <option value="microbe">Microbe Mission</option>
+          </select>
+          <div class="coach-actions">
+            <button class="btn btn-primary" id="startCoachBtn" type="button">Start a challenge</button>
+            <button class="btn btn-secondary" id="hintBtn" type="button">Give me a hint</button>
+            <button class="btn btn-secondary" id="nextStepBtn" type="button">Show next step</button>
+          </div>
+          <div id="coachOutput" class="coach-output"></div>
+          <textarea id="studentAnswer" class="coach-textarea" placeholder="Type your explanation or answer here..."></textarea>
+          <button class="btn btn-secondary" id="checkAnswerBtn" type="button">Check my thinking</button>
+        </section>
+
+        <section class="detail-card">
+          <h2>How to use this hub</h2>
+          <ul>
+            <li>Start with a challenge prompt instead of jumping straight to notes.</li>
+            <li>Use the hint button when you get stuck, but keep thinking for yourself.</li>
+            <li>Explain the idea in your own words before moving on.</li>
+            <li>Return to the event page for deeper background after the coach prompt.</li>
+          </ul>
+        </section>
+
+        <section class="detail-card">
+          <h2>Study loops that build mastery</h2>
+          <ol>
+            <li>Read the concept in short form.</li>
+            <li>Answer a guided question from the coach.</li>
+            <li>Use a hint only if you need structure.</li>
+            <li>Explain the mechanism, cause, or evidence clearly.</li>
+          </ol>
+        </section>
+
+        <section class="detail-card">
+          <h2>Event links</h2>
+          <ul>
+            <li><a href="event-anatomy.html">Anatomy & Physiology</a></li>
+            <li><a href="event-disease.html">Disease Detectives</a></li>
+            <li><a href="event-heredity.html">Heredity</a></li>
+            <li><a href="event-cell-biology.html">Cell Biology</a></li>
+            <li><a href="event-ecology.html">Ecology</a></li>
+            <li><a href="event-forensics.html">Forensics</a></li>
+            <li><a href="event-microbe.html">Microbe Mission</a></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+
+    <script src="coach.js"></script>
+  </body>
+</html>
